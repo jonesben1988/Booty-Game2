@@ -174,9 +174,9 @@
 
   // Sounds
   const SFX = {
-    coin: new Audio('assets/coin.wav'),
-    hit: new Audio('assets/hit.wav'),
-    bg: new Audio('assets/bg.wav')
+    coin: new Audio('coin.wav'),
+    hit: new Audio('hit.wav'),
+    bg: new Audio('bg.wav')
   };
   SFX.bg.loop = true;
   let bgReady = false;
@@ -250,7 +250,7 @@
   }
 
   window.addEventListener('keydown', e => { if (keys.hasOwnProperty(e.code)) { keys[e.code]=1; e.preventDefault(); } });
-  window.addEventListener('keyup', e => { if (keys.hasOwnProperty(e.code)) { keys[e.code)=0; e.preventDefault(); } });
+  window.addEventListener('keyup', e => { if (keys.hasOwnProperty(e.code)) { keys[e.code]=0; e.preventDefault(); } });
 
   // Touch joystick
   function joyStart(x,y){
