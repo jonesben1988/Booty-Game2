@@ -4,13 +4,13 @@ const ASSETS = [
   './index.html',
   './manifest.json',
   './service-worker.js',
-  './icons/icon-192.png',
-  './icons/icon-256.png',
-  './icons/icon-384.png',
-  './icons/icon-512.png',
-  './assets/coin.wav',
-  './assets/hit.wav',
-  './assets/bg.wav'
+  './icon-192.png',
+  './icon-256.png',
+  './icon-384.png',
+  './icon-512.png',
+  './coin.wav',
+  './hit.wav',
+  './bg.wav'
 ];
 
 self.addEventListener('install', (event) => {
